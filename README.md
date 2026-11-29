@@ -48,3 +48,14 @@
 *Last updated: 2026-11-29* · Powered by [**PushMyCode**](https://github.com/PushMyCode-HQ)
 
 </div>
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Union-Find
+|  |
+| ------- |
+| [2076-process-restricted-friend-requests](https://github.com/techadityasinghlodhi-pro/DSA---zero-to-optimal/tree/master/2076-process-restricted-friend-requests) |
+## Graph Theory
+|  |
+| ------- |
+| [2076-process-restricted-friend-requests](https://github.com/techadityasinghlodhi-pro/DSA---zero-to-optimal/tree/master/2076-process-restricted-friend-requests) |
+<!---LeetCode Topics End-->

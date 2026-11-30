@@ -48,3 +48,18 @@
 *Last updated: 2026-11-30* · Powered by [**PushMyCode**](https://github.com/PushMyCode-HQ)
 
 </div>
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Array
+|  |
+| ------- |
+| [1357-apply-discount-every-n-orders](https://github.com/techadityasinghlodhi-pro/DSA---zero-to-optimal/tree/master/1357-apply-discount-every-n-orders) |
+## Hash Table
+|  |
+| ------- |
+| [1357-apply-discount-every-n-orders](https://github.com/techadityasinghlodhi-pro/DSA---zero-to-optimal/tree/master/1357-apply-discount-every-n-orders) |
+## Design
+|  |
+| ------- |
+| [1357-apply-discount-every-n-orders](https://github.com/techadityasinghlodhi-pro/DSA---zero-to-optimal/tree/master/1357-apply-discount-every-n-orders) |
+<!---LeetCode Topics End-->

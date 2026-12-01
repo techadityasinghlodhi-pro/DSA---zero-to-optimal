@@ -1,4 +1,4 @@
-# Japan Population
+# Average Population
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Medium-yellow)
 
@@ -19,10 +19,10 @@ The **CITY** table is described as follows:
 **Language:** SQL  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-01T14:45:24.272Z  
+**Submitted:** 2026-12-01T14:44:17.440Z  
 
 ```sql
-SELECT SUM(POPULATION) FROM CITY WHERE COUNTRYCODE = "JPN"
+SELECT ROUND(AVG(POPULATION)) FROM CITY 
 
 ```
 

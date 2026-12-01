@@ -2,7 +2,7 @@
 
 # 🧠 Coding Solutions
 
-![Total Solved](https://img.shields.io/badge/Total_Solved-65-blue?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Total_Solved-66-blue?style=for-the-badge)
 ![Streak](https://img.shields.io/badge/Streak-4_days-orange?style=for-the-badge)
 ![Last Synced](https://img.shields.io/badge/Last_Synced-12--1--2026-green?style=for-the-badge)
 
@@ -16,17 +16,17 @@
 
 | Difficulty | Solved |
 |:---:|:---:|
-| 🟢 Easy | **2** |
+| 🟢 Easy | **3** |
 | 🟡 Medium | **62** |
 | 🔴 Hard | **1** |
-| **Total** | **65** |
+| **Total** | **66** |
 
 ## 🛠️ Languages
 
 | Language | Solutions |
 |:---:|:---:|
 | SQL | **56** |
-| Python | **8** |
+| Python | **9** |
 | C++ | **1** |
 
 ## 📂 Repository Structure
@@ -49,18 +49,3 @@
 *Last updated: 2026-12-01* · Powered by [**PushMyCode**](https://github.com/PushMyCode-HQ)
 
 </div>
-<!---LeetCode Topics Start-->
-# LeetCode Topics
-## Two Pointers
-|  |
-| ------- |
-| [2000-reverse-prefix-of-word](https://github.com/techadityasinghlodhi-pro/DSA---zero-to-optimal/tree/master/2000-reverse-prefix-of-word) |
-## String
-|  |
-| ------- |
-| [2000-reverse-prefix-of-word](https://github.com/techadityasinghlodhi-pro/DSA---zero-to-optimal/tree/master/2000-reverse-prefix-of-word) |
-## Stack
-|  |
-| ------- |
-| [2000-reverse-prefix-of-word](https://github.com/techadityasinghlodhi-pro/DSA---zero-to-optimal/tree/master/2000-reverse-prefix-of-word) |
-<!---LeetCode Topics End-->

@@ -49,3 +49,18 @@
 *Last updated: 2026-12-01* · Powered by [**PushMyCode**](https://github.com/PushMyCode-HQ)
 
 </div>
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Two Pointers
+|  |
+| ------- |
+| [2000-reverse-prefix-of-word](https://github.com/techadityasinghlodhi-pro/DSA---zero-to-optimal/tree/master/2000-reverse-prefix-of-word) |
+## String
+|  |
+| ------- |
+| [2000-reverse-prefix-of-word](https://github.com/techadityasinghlodhi-pro/DSA---zero-to-optimal/tree/master/2000-reverse-prefix-of-word) |
+## Stack
+|  |
+| ------- |
+| [2000-reverse-prefix-of-word](https://github.com/techadityasinghlodhi-pro/DSA---zero-to-optimal/tree/master/2000-reverse-prefix-of-word) |
+<!---LeetCode Topics End-->

@@ -1,4 +1,4 @@
-# Revising Aggregations - The Count Function
+# Revising Aggregations - The Sum Function
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Medium-yellow)
 
@@ -18,10 +18,10 @@ The **CITY** table is described as follows:
 **Language:** SQL  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-01T14:39:27.570Z  
+**Submitted:** 2026-12-01T14:41:05.198Z  
 
 ```sql
-SELECT COUNT(NAME) FROM CITY WHERE POPULATION > 100000
+SELECT SUM(POPULATION) FROM CITY WHERE DISTRICT = "California"
 
 ```
 

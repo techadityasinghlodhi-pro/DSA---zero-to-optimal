@@ -1,4 +1,4 @@
-# Revising Aggregations - Averages
+# Average Population
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Medium-yellow)
 
@@ -18,10 +18,10 @@ The **CITY** table is described as follows:
 **Language:** SQL  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-01T14:42:59.213Z  
+**Submitted:** 2026-12-01T14:44:17.173Z  
 
 ```sql
-SELECT AVG(POPULATION) FROM CITY WHERE DISTRICT = "California"
+SELECT ROUND(AVG(POPULATION)) FROM CITY 
 
 ```
 

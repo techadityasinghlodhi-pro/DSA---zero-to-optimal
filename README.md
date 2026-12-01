@@ -49,3 +49,14 @@
 *Last updated: 2026-12-01* · Powered by [**PushMyCode**](https://github.com/PushMyCode-HQ)
 
 </div>
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Two Pointers
+|  |
+| ------- |
+| [3794-reverse-string-prefix](https://github.com/techadityasinghlodhi-pro/DSA---zero-to-optimal/tree/master/3794-reverse-string-prefix) |
+## String
+|  |
+| ------- |
+| [3794-reverse-string-prefix](https://github.com/techadityasinghlodhi-pro/DSA---zero-to-optimal/tree/master/3794-reverse-string-prefix) |
+<!---LeetCode Topics End-->

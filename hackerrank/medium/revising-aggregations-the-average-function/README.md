@@ -1,4 +1,4 @@
-# Revising Aggregations - The Sum Function
+# Revising Aggregations - Averages
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Medium-yellow)
 
@@ -21,10 +21,10 @@ The **CITY** table is described as follows:
 **Language:** SQL  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-01T14:41:07.445Z  
+**Submitted:** 2026-12-01T14:42:47.203Z  
 
 ```sql
-SELECT SUM(POPULATION) FROM CITY WHERE DISTRICT = "California"
+SELECT AVG(POPULATION) FROM CITY WHERE DISTRICT = "California"
 
 ```
 

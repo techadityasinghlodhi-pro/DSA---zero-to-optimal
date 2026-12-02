@@ -1,4 +1,4 @@
-# Weather Observation Station 13
+# Weather Observation Station 14
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Medium-yellow)
 
@@ -22,10 +22,10 @@ where *LAT\_N* is the northern latitude and *LONG\_W* is the western longitude.
 **Language:** SQL  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-02T16:25:52.284Z  
+**Submitted:** 2026-12-02T16:29:38.554Z  
 
 ```sql
-SELECT TRUNCATE(SUM(LAT_N),4) FROM STATION WHERE LAT_N BETWEEN 38.7880 AND 137.2345
+SELECT MAX(TRUNCATE(LAT_N,4)) FROM STATION WHERE LAT_N < 137.2345
 
 ```
 

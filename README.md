@@ -59,4 +59,8 @@
 |  |
 | ------- |
 | [3884-first-matching-character-from-both-ends](https://github.com/techadityasinghlodhi-pro/DSA---zero-to-optimal/tree/master/3884-first-matching-character-from-both-ends) |
+## Linked List
+|  |
+| ------- |
+| [0083-remove-duplicates-from-sorted-list](https://github.com/techadityasinghlodhi-pro/DSA---zero-to-optimal/tree/master/0083-remove-duplicates-from-sorted-list) |
 <!---LeetCode Topics End-->

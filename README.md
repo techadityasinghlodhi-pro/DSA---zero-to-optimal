@@ -49,3 +49,14 @@
 *Last updated: 2026-12-04* · Powered by [**PushMyCode**](https://github.com/PushMyCode-HQ)
 
 </div>
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Two Pointers
+|  |
+| ------- |
+| [3884-first-matching-character-from-both-ends](https://github.com/techadityasinghlodhi-pro/DSA---zero-to-optimal/tree/master/3884-first-matching-character-from-both-ends) |
+## String
+|  |
+| ------- |
+| [3884-first-matching-character-from-both-ends](https://github.com/techadityasinghlodhi-pro/DSA---zero-to-optimal/tree/master/3884-first-matching-character-from-both-ends) |
+<!---LeetCode Topics End-->

@@ -49,3 +49,10 @@
 *Last updated: 2026-12-04* · Powered by [**PushMyCode**](https://github.com/PushMyCode-HQ)
 
 </div>
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Database
+|  |
+| ------- |
+| [0176-second-highest-salary](https://github.com/techadityasinghlodhi-pro/DSA---zero-to-optimal/tree/master/0176-second-highest-salary) |
+<!---LeetCode Topics End-->

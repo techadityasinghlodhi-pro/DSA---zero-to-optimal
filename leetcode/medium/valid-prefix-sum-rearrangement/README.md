@@ -54,28 +54,42 @@ Python
 
 **Language:** Python  
 **Runtime:** 0 ms  
-**Memory:** 12.1 MB  
-**Submitted:** 2026-12-05T15:15:35.348Z  
+**Memory:** 12.3 MB  
+**Submitted:** 2026-12-05T15:28:53.299Z  
 
 ```py
 class Solution(object):
     def rearrangeArray(self, nums, k):
         if sum(nums) == k:
             return []
+
+        s = 0
+        for i in nums:
+            s+= i
+            if s == k:
+                break
+        else:
+            return nums
+            
+        
         nums.sort()
         total = 0
 
         for i in range(len(nums)):
             total = total + nums[i]
             if total == k:
+                swap = False
                 for j in range(i + 1, len(nums)):
                     if nums[j] != nums[i]:
                         total -= nums[i]
                         nums[i],nums[j] = nums[j],nums[i]
                         total += nums[i]
+                        swap = True
                         break
-                    else:
-                        return []
+                if not swap:
+                    return []
+
+                
         return nums
 ```
 

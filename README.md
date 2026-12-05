@@ -49,3 +49,18 @@
 *Last updated: 2026-12-05* · Powered by [**PushMyCode**](https://github.com/PushMyCode-HQ)
 
 </div>
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## String
+|  |
+| ------- |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/techadityasinghlodhi-pro/DSA---zero-to-optimal/tree/master/3561-resulting-string-after-adjacent-removals) |
+## Stack
+|  |
+| ------- |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/techadityasinghlodhi-pro/DSA---zero-to-optimal/tree/master/3561-resulting-string-after-adjacent-removals) |
+## Simulation
+|  |
+| ------- |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/techadityasinghlodhi-pro/DSA---zero-to-optimal/tree/master/3561-resulting-string-after-adjacent-removals) |
+<!---LeetCode Topics End-->

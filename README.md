@@ -49,3 +49,10 @@
 *Last updated: 2026-12-06* · Powered by [**PushMyCode**](https://github.com/PushMyCode-HQ)
 
 </div>
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Database
+|  |
+| ------- |
+| [0184-department-highest-salary](https://github.com/techadityasinghlodhi-pro/DSA---zero-to-optimal/tree/master/0184-department-highest-salary) |
+<!---LeetCode Topics End-->

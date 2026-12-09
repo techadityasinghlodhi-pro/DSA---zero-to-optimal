@@ -49,3 +49,22 @@
 *Last updated: 2026-12-09* · Powered by [**PushMyCode**](https://github.com/PushMyCode-HQ)
 
 </div>
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Tree
+|  |
+| ------- |
+| [0100-same-tree](https://github.com/techadityasinghlodhi-pro/DSA---zero-to-optimal/tree/master/0100-same-tree) |
+## Depth-First Search
+|  |
+| ------- |
+| [0100-same-tree](https://github.com/techadityasinghlodhi-pro/DSA---zero-to-optimal/tree/master/0100-same-tree) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0100-same-tree](https://github.com/techadityasinghlodhi-pro/DSA---zero-to-optimal/tree/master/0100-same-tree) |
+## Binary Tree
+|  |
+| ------- |
+| [0100-same-tree](https://github.com/techadityasinghlodhi-pro/DSA---zero-to-optimal/tree/master/0100-same-tree) |
+<!---LeetCode Topics End-->

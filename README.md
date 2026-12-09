@@ -49,3 +49,14 @@
 *Last updated: 2026-12-09* · Powered by [**PushMyCode**](https://github.com/PushMyCode-HQ)
 
 </div>
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Two Pointers
+|  |
+| ------- |
+| [0125-valid-palindrome](https://github.com/techadityasinghlodhi-pro/DSA---zero-to-optimal/tree/master/0125-valid-palindrome) |
+## String
+|  |
+| ------- |
+| [0125-valid-palindrome](https://github.com/techadityasinghlodhi-pro/DSA---zero-to-optimal/tree/master/0125-valid-palindrome) |
+<!---LeetCode Topics End-->

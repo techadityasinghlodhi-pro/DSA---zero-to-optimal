@@ -44,9 +44,9 @@ Output: false
 ## Solution
 
 **Language:** Python  
-**Runtime:** 0 ms  
-**Memory:** 12.2 MB  
-**Submitted:** 2026-12-09T09:09:03.305Z  
+**Runtime:** 0 ms (beats 100.00%)  
+**Memory:** 12.5 MB (beats 10.42%)  
+**Submitted:** 2026-12-09T09:17:26.934Z  
 
 ```py
 # Definition for a binary tree node.
@@ -59,10 +59,10 @@ class Solution(object):
     def isSameTree(self, p, q):
         if p is None and q is None:
             return True
-        elif p is None or q is None:
+        if p is None or q is None:
             return False
     
-        return p.val == q.val and self.isSameTree(p.left,q.left) and self.isSameTree(q.right,q.right)
+        return p.val == q.val and self.isSameTree(p.left,q.left) and self.isSameTree(p.right,q.right)
         
 ```
 

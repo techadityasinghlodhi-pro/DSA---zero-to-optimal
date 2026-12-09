@@ -59,4 +59,16 @@
 |  |
 | ------- |
 | [0125-valid-palindrome](https://github.com/techadityasinghlodhi-pro/DSA---zero-to-optimal/tree/master/0125-valid-palindrome) |
+## Array
+|  |
+| ------- |
+| [0078-subsets](https://github.com/techadityasinghlodhi-pro/DSA---zero-to-optimal/tree/master/0078-subsets) |
+## Backtracking
+|  |
+| ------- |
+| [0078-subsets](https://github.com/techadityasinghlodhi-pro/DSA---zero-to-optimal/tree/master/0078-subsets) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0078-subsets](https://github.com/techadityasinghlodhi-pro/DSA---zero-to-optimal/tree/master/0078-subsets) |
 <!---LeetCode Topics End-->

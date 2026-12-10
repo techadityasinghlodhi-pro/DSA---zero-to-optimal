@@ -49,3 +49,18 @@
 *Last updated: 2026-12-09* · Powered by [**PushMyCode**](https://github.com/PushMyCode-HQ)
 
 </div>
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Array
+|  |
+| ------- |
+| [2295-replace-elements-in-an-array](https://github.com/techadityasinghlodhi-pro/DSA---zero-to-optimal/tree/master/2295-replace-elements-in-an-array) |
+## Hash Table
+|  |
+| ------- |
+| [2295-replace-elements-in-an-array](https://github.com/techadityasinghlodhi-pro/DSA---zero-to-optimal/tree/master/2295-replace-elements-in-an-array) |
+## Simulation
+|  |
+| ------- |
+| [2295-replace-elements-in-an-array](https://github.com/techadityasinghlodhi-pro/DSA---zero-to-optimal/tree/master/2295-replace-elements-in-an-array) |
+<!---LeetCode Topics End-->

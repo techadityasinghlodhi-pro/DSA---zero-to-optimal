@@ -49,3 +49,18 @@
 *Last updated: 2026-12-13* · Powered by [**PushMyCode**](https://github.com/PushMyCode-HQ)
 
 </div>
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Array
+|  |
+| ------- |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/techadityasinghlodhi-pro/DSA---zero-to-optimal/tree/master/2088-count-fertile-pyramids-in-a-land) |
+## Dynamic Programming
+|  |
+| ------- |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/techadityasinghlodhi-pro/DSA---zero-to-optimal/tree/master/2088-count-fertile-pyramids-in-a-land) |
+## Matrix
+|  |
+| ------- |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/techadityasinghlodhi-pro/DSA---zero-to-optimal/tree/master/2088-count-fertile-pyramids-in-a-land) |
+<!---LeetCode Topics End-->

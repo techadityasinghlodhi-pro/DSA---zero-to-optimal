@@ -49,3 +49,22 @@
 *Last updated: 2026-12-14* · Powered by [**PushMyCode**](https://github.com/PushMyCode-HQ)
 
 </div>
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Array
+|  |
+| ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/techadityasinghlodhi-pro/DSA---zero-to-optimal/tree/master/1992-find-all-groups-of-farmland) |
+## Depth-First Search
+|  |
+| ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/techadityasinghlodhi-pro/DSA---zero-to-optimal/tree/master/1992-find-all-groups-of-farmland) |
+## Breadth-First Search
+|  |
+| ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/techadityasinghlodhi-pro/DSA---zero-to-optimal/tree/master/1992-find-all-groups-of-farmland) |
+## Matrix
+|  |
+| ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/techadityasinghlodhi-pro/DSA---zero-to-optimal/tree/master/1992-find-all-groups-of-farmland) |
+<!---LeetCode Topics End-->

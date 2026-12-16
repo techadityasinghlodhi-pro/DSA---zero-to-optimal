@@ -55,6 +55,7 @@
 |  |
 | ------- |
 | [1992-find-all-groups-of-farmland](https://github.com/techadityasinghlodhi-pro/DSA---zero-to-optimal/tree/master/1992-find-all-groups-of-farmland) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/techadityasinghlodhi-pro/DSA---zero-to-optimal/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -67,4 +68,8 @@
 |  |
 | ------- |
 | [1992-find-all-groups-of-farmland](https://github.com/techadityasinghlodhi-pro/DSA---zero-to-optimal/tree/master/1992-find-all-groups-of-farmland) |
+## Dynamic Programming
+|  |
+| ------- |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/techadityasinghlodhi-pro/DSA---zero-to-optimal/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 <!---LeetCode Topics End-->

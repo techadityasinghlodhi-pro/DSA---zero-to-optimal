@@ -48,9 +48,9 @@ Python
 ## Solution
 
 **Language:** Python  
-**Runtime:** 0 ms  
-**Memory:** 12.2 MB  
-**Submitted:** 2026-12-17T19:47:32.656Z  
+**Runtime:** 1601 ms  
+**Memory:** 28.4 MB (beats 50.00%)  
+**Submitted:** 2026-12-17T19:47:38.933Z  
 
 ```py
 class Solution(object):
@@ -58,6 +58,7 @@ class Solution(object):
         n = len(nums)
         if n <= 2:
             return n
+
         left_len = [1] * n
         for i in range(1, n):
             if i == 1:
@@ -96,8 +97,13 @@ class Solution(object):
                     d = total_span // 2
                     ok_left = (diff_left is None) or (diff_left == d)
                     ok_right = (diff_right is None) or (diff_right == d)
+
                     if ok_left and ok_right:
                         ans = max(ans, left_len[i - 1] + 1 + right_len[i + 1])
+                    elif ok_left:
+                        ans = max(ans, left_len[i - 1] + 2)
+                    elif ok_right:
+                        ans = max(ans, 2 + right_len[i + 1])
 
         return ans
 ```

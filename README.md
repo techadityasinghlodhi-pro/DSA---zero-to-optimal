@@ -4,9 +4,9 @@
 
 # Coding Solutions
 
-![Total Solved](https://img.shields.io/badge/Total_Solved-120-blue?style=for-the-badge)
-![Streak](https://img.shields.io/badge/Streak-2_days-orange?style=for-the-badge)
-![Last Synced](https://img.shields.io/badge/Last_Synced-2026--12--17-green?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Total_Solved-122-blue?style=for-the-badge)
+![Streak](https://img.shields.io/badge/Streak-3_days-orange?style=for-the-badge)
+![Last Synced](https://img.shields.io/badge/Last_Synced-2026--12--18-green?style=for-the-badge)
 
 > 🚀 Auto-synced by [**PushMyCode**](https://github.com/PushMyCode-HQ) — solve it, forget it, it's on GitHub.
 
@@ -19,16 +19,16 @@
 | Difficulty | Solved |
 |:---:|:---:|
 | 🟢 Easy | **17** |
-| 🟡 Medium | **98** |
-| 🔴 Hard | **5** |
-| **Total** | **120** |
+| 🟡 Medium | **99** |
+| 🔴 Hard | **6** |
+| **Total** | **122** |
 
 ## 🛠️ Languages
 
 | Language | Solutions |
 |:---:|:---:|
 | SQL | **77** |
-| Python | **42** |
+| Python | **44** |
 | C++ | **1** |
 
 ## 📂 Repository Structure
@@ -50,25 +50,6 @@
 
 <div align="center">
 
-*Last updated: 2026-12-17* · Powered by [**PushMyCode**](https://github.com/PushMyCode-HQ)
+*Last updated: 2026-12-18* · Powered by [**PushMyCode**](https://github.com/PushMyCode-HQ)
 
 </div>
-<!---LeetCode Topics Start-->
-# LeetCode Topics
-## Array
-|  |
-| ------- |
-| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/techadityasinghlodhi-pro/DSA---zero-to-optimal/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
-## Dynamic Programming
-|  |
-| ------- |
-| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/techadityasinghlodhi-pro/DSA---zero-to-optimal/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
-## Prefix Sum
-|  |
-| ------- |
-| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/techadityasinghlodhi-pro/DSA---zero-to-optimal/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
-## Li Chao Tree
-|  |
-| ------- |
-| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/techadityasinghlodhi-pro/DSA---zero-to-optimal/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
-<!---LeetCode Topics End-->

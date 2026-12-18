@@ -53,3 +53,22 @@
 *Last updated: 2026-12-17* · Powered by [**PushMyCode**](https://github.com/PushMyCode-HQ)
 
 </div>
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Array
+|  |
+| ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/techadityasinghlodhi-pro/DSA---zero-to-optimal/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Dynamic Programming
+|  |
+| ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/techadityasinghlodhi-pro/DSA---zero-to-optimal/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Prefix Sum
+|  |
+| ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/techadityasinghlodhi-pro/DSA---zero-to-optimal/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Li Chao Tree
+|  |
+| ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/techadityasinghlodhi-pro/DSA---zero-to-optimal/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+<!---LeetCode Topics End-->

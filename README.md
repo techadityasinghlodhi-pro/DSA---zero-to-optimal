@@ -53,3 +53,18 @@
 *Last updated: 2026-12-19* · Powered by [**PushMyCode**](https://github.com/PushMyCode-HQ)
 
 </div>
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Array
+|  |
+| ------- |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/techadityasinghlodhi-pro/DSA---zero-to-optimal/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+## Two Pointers
+|  |
+| ------- |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/techadityasinghlodhi-pro/DSA---zero-to-optimal/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+## String
+|  |
+| ------- |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/techadityasinghlodhi-pro/DSA---zero-to-optimal/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+<!---LeetCode Topics End-->

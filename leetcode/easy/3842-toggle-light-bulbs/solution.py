@@ -1,14 +1,10 @@
 class Solution(object):
     def toggleLightBulbs(self, bulbs):
-        state = {}
+        arr = [False] * 101
         for i in bulbs:
-            if i in state:
-                state[i] +=1 
-            else:
-                state[i] = 1
+            arr[i] = not arr[i]
         ans = []
-        for key in state:
-            if state[key] %2 != 0:
-                ans.append(key)
-        ans.sort()
-        return [] if len(ans) < 1 else ans 
+        for i in range(len(arr)):
+            if arr[i]:
+                ans.append(i)
+        return ans if ans else []

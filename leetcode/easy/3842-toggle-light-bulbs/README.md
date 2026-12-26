@@ -53,18 +53,19 @@ Return the list of integers denoting the light bulbs that are on in the end, **s
 ## Solution
 
 **Language:** Python  
-**Runtime:** 2 ms (beats 100.00%)  
-**Memory:** 12.2 MB (beats 41.67%)  
-**Submitted:** 2026-12-26T18:34:28.793Z  
+**Runtime:** 4 ms (beats 91.67%)  
+**Memory:** 12.2 MB (beats 20.24%)  
+**Submitted:** 2026-12-26T18:35:25.533Z  
 
 ```py
 class Solution(object):
     def toggleLightBulbs(self, bulbs):
-        arr = [False] * 101
+        n = max(bulbs) +1
+        arr = [False] * n
         for i in bulbs:
             arr[i] = not arr[i]
         ans = []
-        for i in range(len(arr)):
+        for i in range(n):
             if arr[i]:
                 ans.append(i)
         return ans if ans else []

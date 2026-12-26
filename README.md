@@ -53,3 +53,22 @@
 *Last updated: 2026-12-25* · Powered by [**PushMyCode**](https://github.com/PushMyCode-HQ)
 
 </div>
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Array
+|  |
+| ------- |
+| [3842-toggle-light-bulbs](https://github.com/techadityasinghlodhi-pro/DSA---zero-to-optimal/tree/master/3842-toggle-light-bulbs) |
+## Hash Table
+|  |
+| ------- |
+| [3842-toggle-light-bulbs](https://github.com/techadityasinghlodhi-pro/DSA---zero-to-optimal/tree/master/3842-toggle-light-bulbs) |
+## Sorting
+|  |
+| ------- |
+| [3842-toggle-light-bulbs](https://github.com/techadityasinghlodhi-pro/DSA---zero-to-optimal/tree/master/3842-toggle-light-bulbs) |
+## Simulation
+|  |
+| ------- |
+| [3842-toggle-light-bulbs](https://github.com/techadityasinghlodhi-pro/DSA---zero-to-optimal/tree/master/3842-toggle-light-bulbs) |
+<!---LeetCode Topics End-->

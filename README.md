@@ -4,7 +4,7 @@
 
 # Coding Solutions
 
-![Total Solved](https://img.shields.io/badge/Total_Solved-131-blue?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Total_Solved-132-blue?style=for-the-badge)
 ![Streak](https://img.shields.io/badge/Streak-11_days-orange?style=for-the-badge)
 ![Last Synced](https://img.shields.io/badge/Last_Synced-2026--12--26-green?style=for-the-badge)
 
@@ -18,17 +18,17 @@
 
 | Difficulty | Solved |
 |:---:|:---:|
-| 🟢 Easy | **21** |
+| 🟢 Easy | **22** |
 | 🟡 Medium | **102** |
 | 🔴 Hard | **8** |
-| **Total** | **131** |
+| **Total** | **132** |
 
 ## 🛠️ Languages
 
 | Language | Solutions |
 |:---:|:---:|
 | SQL | **77** |
-| Python | **53** |
+| Python | **54** |
 | C++ | **1** |
 
 ## 📂 Repository Structure
@@ -53,22 +53,3 @@
 *Last updated: 2026-12-26* · Powered by [**PushMyCode**](https://github.com/PushMyCode-HQ)
 
 </div>
-<!---LeetCode Topics Start-->
-# LeetCode Topics
-## Array
-|  |
-| ------- |
-| [3842-toggle-light-bulbs](https://github.com/techadityasinghlodhi-pro/DSA---zero-to-optimal/tree/master/3842-toggle-light-bulbs) |
-## Hash Table
-|  |
-| ------- |
-| [3842-toggle-light-bulbs](https://github.com/techadityasinghlodhi-pro/DSA---zero-to-optimal/tree/master/3842-toggle-light-bulbs) |
-## Sorting
-|  |
-| ------- |
-| [3842-toggle-light-bulbs](https://github.com/techadityasinghlodhi-pro/DSA---zero-to-optimal/tree/master/3842-toggle-light-bulbs) |
-## Simulation
-|  |
-| ------- |
-| [3842-toggle-light-bulbs](https://github.com/techadityasinghlodhi-pro/DSA---zero-to-optimal/tree/master/3842-toggle-light-bulbs) |
-<!---LeetCode Topics End-->

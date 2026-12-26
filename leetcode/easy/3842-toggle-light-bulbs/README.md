@@ -53,25 +53,21 @@ Return the list of integers denoting the light bulbs that are on in the end, **s
 ## Solution
 
 **Language:** Python  
-**Runtime:** 8 ms (beats 51.19%)  
+**Runtime:** 2 ms (beats 100.00%)  
 **Memory:** 12.2 MB (beats 41.67%)  
-**Submitted:** 2026-12-26T18:19:00.487Z  
+**Submitted:** 2026-12-26T18:34:28.793Z  
 
 ```py
 class Solution(object):
     def toggleLightBulbs(self, bulbs):
-        state = {}
+        arr = [False] * 101
         for i in bulbs:
-            if i in state:
-                state[i] +=1 
-            else:
-                state[i] = 1
+            arr[i] = not arr[i]
         ans = []
-        for key in state:
-            if state[key] %2 != 0:
-                ans.append(key)
-        ans.sort()
-        return [] if len(ans) < 1 else ans 
+        for i in range(len(arr)):
+            if arr[i]:
+                ans.append(i)
+        return ans if ans else []
 ```
 
 ---

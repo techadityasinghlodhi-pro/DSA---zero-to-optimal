@@ -53,3 +53,18 @@
 *Last updated: 2026-12-26* · Powered by [**PushMyCode**](https://github.com/PushMyCode-HQ)
 
 </div>
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Math
+|  |
+| ------- |
+| [3894-traffic-signal-color](https://github.com/techadityasinghlodhi-pro/DSA---zero-to-optimal/tree/master/3894-traffic-signal-color) |
+## String
+|  |
+| ------- |
+| [3894-traffic-signal-color](https://github.com/techadityasinghlodhi-pro/DSA---zero-to-optimal/tree/master/3894-traffic-signal-color) |
+## Simulation
+|  |
+| ------- |
+| [3894-traffic-signal-color](https://github.com/techadityasinghlodhi-pro/DSA---zero-to-optimal/tree/master/3894-traffic-signal-color) |
+<!---LeetCode Topics End-->

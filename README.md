@@ -53,3 +53,14 @@
 *Last updated: 2026-12-31* · Powered by [**PushMyCode**](https://github.com/PushMyCode-HQ)
 
 </div>
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Binary Search
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/techadityasinghlodhi-pro/DSA---zero-to-optimal/tree/master/0278-first-bad-version) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/techadityasinghlodhi-pro/DSA---zero-to-optimal/tree/master/0278-first-bad-version) |
+<!---LeetCode Topics End-->
